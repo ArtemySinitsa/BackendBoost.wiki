@@ -18,8 +18,12 @@ Backend Boost is a learning material repository focused on various backend topic
 
 ## Leave Your Feedback
 
-We value your feedback as it helps us improve the quality and effectiveness of the learning materials provided in Backend Boost. Please take a moment to leave your feedback on the learning process, including the learning materials, time required, and any suggestions for improvement. Your input is **highly appreciated** in shaping the Backend Boost and making it more useful for everyone.
+We'd love to hear from you! Your feedback is incredibly valuable in making Backend Boost even better. Please take a moment to share your thoughts on the learning process, including the materials, time it took, and any suggestions you have for improvement. We really appreciate your input, and it plays a crucial role in shaping the future of Backend Boost to benefit everyone. So, don't hesitate to let us know what you think!
 
 ## Additional Learning Materials
 
 If you came across any additional learning materials during your exploration that you found helpful and relevant to the topic, we encourage you to share them. By sharing your discoveries, you contribute to the continuous growth and expansion of the available resources, enabling others to benefit from your findings.
+
+
+Share the knowledge! If you stumbled upon any extra learning materials that proved useful and relevant to the topic, we invite you to share them with us. By sharing your discoveries, you're playing a key role in the ongoing growth and expansion of our available resources. Your contributions will benefit others on their learning path and make backend boost stronger. So, spread the knowledge and help us learn together!
+
