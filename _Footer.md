@@ -22,8 +22,5 @@ We'd love to hear from you! Your feedback is incredibly valuable in making Backe
 
 ## Additional Learning Materials
 
-If you came across any additional learning materials during your exploration that you found helpful and relevant to the topic, we encourage you to share them. By sharing your discoveries, you contribute to the continuous growth and expansion of the available resources, enabling others to benefit from your findings.
-
-
 Share the knowledge! If you stumbled upon any extra learning materials that proved useful and relevant to the topic, we invite you to share them with us. By sharing your discoveries, you're playing a key role in the ongoing growth and expansion of our available resources. Your contributions will benefit others on their learning path and make backend boost stronger. So, spread the knowledge and help us learn together!
 
