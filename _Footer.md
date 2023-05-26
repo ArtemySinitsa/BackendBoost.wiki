@@ -11,8 +11,8 @@ Backend Boost is a learning material repository focused on various backend topic
 3. Fork the Backend Boost repository to your GitHub account.
 4. Code your implementation, experiment, or exploration in your forked repository.
 5. Try to follow examples that are in learning materials and expand on them. If you hit a wall - try and find new resources to overcome it. Also, remember that you can always seek guidance and assistance from your mentor.
-6. Once you feel confident in your understanding and have completed your learning journey, push you last changes to your repository and request your mentor to review your work.
-7. The administrators will assess your code, provide feedback, and mark your learning journey as complete.
+6. Once you feel confident in your understanding and have completed your learning journey, push your last changes to your repository and request your mentor to review your work.
+7. The administrators will discuss your code with you, provide feedback, and mark your learning journey as complete.
 8. As part of the process, you are encouraged to leave feedback on the learning materials, including their helpfulness, time required, and any additional resources you found beneficial.
 9. Share any additional learning materials you discovered during your exploration to contribute to the collective knowledge of the community.
 
